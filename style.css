@@ -269,13 +269,19 @@ body:has(.about-section) .section:nth-of-type(2) p {
   *, *::before, *::after, html::before { animation: none !important; transition: none !important; }
 }
 
-/* home page name: liquid metal lettering */
-body:has(.about-me-container) header h1 {
+/* "Yusan Khatiwada": light through a prism */
+.prism {
+  background: url('/prism.jpg') 0 50% / auto 180%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: flow 30s linear infinite alternate;
+}
+span.prism, a.prism { background-size: 420px auto; font-weight: 700; }
+header h1.prism {
   font-family: 'Oswald', Impact, sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 3px; line-height: 1.2;
   font-size: clamp(38px, 10vw, 104px);
-  background: url('/metal.jpg') 0 50% / auto 180%;
+  background: url('/prism.jpg') 0 50% / auto 180%;
   -webkit-background-clip: text; background-clip: text; color: transparent;
-  animation: rise 0.9s ease-out both, flow 26s ease-in-out infinite alternate;
+  animation: rise 0.9s ease-out both, flow 30s linear infinite alternate;
 }
 @keyframes flow { to { background-position: 100% 50%; } }
-@media (prefers-reduced-motion: reduce) { body:has(.about-me-container) header h1 { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .prism, header h1.prism { animation: none !important; } }
