@@ -113,3 +113,6 @@ h2 { font-size: 27px; letter-spacing: -0.5px; line-height: 1.25; color: var(--te
 footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 16px 36px; }
 main { padding-bottom: 28px; }
 @media (prefers-reduced-motion: reduce) { .band { transition: none; } }
+
+.artists { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+.artists li { margin: 0; padding: 7px 16px; border: 1px solid var(--line); border-radius: 999px; }
