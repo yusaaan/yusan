@@ -1,3 +1,4 @@
+@font-face { font-family: 'Cinzel'; src: url('/fonts/cinzel.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: 'Oswald'; src: url('/fonts/oswald.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
 @font-face { font-family: 'Instrument Serif'; src: url('/fonts/serif.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: 'Instrument Serif'; src: url('/fonts/serif-italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
@@ -210,8 +211,8 @@ h2 { font-size: 28px; }
 body:has(.about-section) .section:nth-of-type(2) { text-align: center; }
 body:has(.about-section) .section:nth-of-type(2) h2 { font-family: 'Space Grotesk', sans-serif; font-style: normal; font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: var(--muted); }
 body:has(.about-section) .section:nth-of-type(2) p {
-  font-family: 'Oswald', Impact, sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 6px;
-  font-size: clamp(56px, 12vw, 104px); line-height: 1.2; margin: 0; color: var(--text); padding-left: 6px;
+  font-family: 'Cinzel', Georgia, serif; font-weight: 400; letter-spacing: 5px;
+  font-size: clamp(42px, 9vw, 76px); line-height: 1.2; margin: 0; color: var(--text); padding-left: 6px;
 }
 
 /* ---------- photo ---------- */
