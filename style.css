@@ -251,8 +251,7 @@ body:has(.about-section) .section:nth-of-type(2) p {
 .artists li:nth-child(6n) { --hue: #9b7bff; }
 .artists li:hover { border-color: var(--hue); transform: translateY(-3px); }
 
-.contact-link { color: var(--text); margin-left: 4px; text-decoration: underline; text-decoration-color: rgba(233,230,223,0.4); }
-.contact-link:hover, .contact-link:focus-visible { text-decoration-color: var(--text); }
+.contact-link { text-underline-offset: 4px; }
 
 @keyframes rise { from { opacity: 0; transform: translateY(22px); } }
 @keyframes grow { from { width: 0; opacity: 0; } }
