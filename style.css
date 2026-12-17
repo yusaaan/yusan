@@ -96,8 +96,8 @@ h2 { font-size: 27px; letter-spacing: -0.5px; line-height: 1.25; color: var(--te
 .ab { padding: 0; }
 .ab p { margin: 0; padding: 15px 0; border-top: 1px solid var(--line); color: var(--muted); overflow-wrap: anywhere; }
 .ab p:last-child { padding-bottom: 0; }
-.contact-link { color: var(--text); margin-left: 4px; text-decoration: underline; text-decoration-color: rgba(233,230,223,0.4); }
-.contact-link:hover, .contact-link:focus-visible { text-decoration-color: var(--text); }
+.contact-link { color: #bfd0f5; margin-left: 4px; text-decoration: none; }
+.contact-link:hover, .contact-link:focus-visible { color: var(--text); text-decoration: none; }
 
 @media (max-width: 768px) {
   header { padding-top: 48px; }
@@ -251,7 +251,6 @@ body:has(.about-section) .section:nth-of-type(2) p {
 .artists li:nth-child(6n) { --hue: #9b7bff; }
 .artists li:hover { border-color: var(--hue); transform: translateY(-3px); }
 
-.contact-link { text-underline-offset: 4px; }
 
 @keyframes rise { from { opacity: 0; transform: translateY(22px); } }
 @keyframes grow { from { width: 0; opacity: 0; } }
