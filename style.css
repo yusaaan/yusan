@@ -296,4 +296,4 @@ header h1.prism {
 .poem summary::after { content: "+"; font-style: normal; color: var(--accent); }
 .poem[open] summary::after { content: "\2212"; }
 .poem summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.verse { white-space: pre-wrap; font-family: var(--serif); font-size: 21px; line-height: 1.6; color: var(--muted); padding: 2px 0 24px; }
+.verse { white-space: pre-wrap; font-family: var(--serif); font-size: 21px; line-height: 1.6; color: #e6cc9f; padding: 2px 0 24px; }
