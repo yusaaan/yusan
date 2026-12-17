@@ -285,3 +285,15 @@ header h1.prism {
 }
 @keyframes flow { to { background-position: 100% 50%; } }
 @media (prefers-reduced-motion: reduce) { .prism, header h1.prism { animation: none !important; } }
+
+/* ---------- i write sometimes ---------- */
+.writing h2 { text-transform: none; }
+.section:nth-of-type(5) { animation-delay: 0.78s; }
+.poem { border-top: 1px solid var(--line); }
+.poem:last-child { padding-bottom: 0; }
+.poem summary { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 16px 0; cursor: pointer; list-style: none; font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--text); }
+.poem summary::-webkit-details-marker { display: none; }
+.poem summary::after { content: "+"; font-style: normal; color: var(--accent); }
+.poem[open] summary::after { content: "\2212"; }
+.poem summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.verse { white-space: pre-wrap; font-family: var(--serif); font-size: 21px; line-height: 1.6; color: var(--muted); padding: 2px 0 24px; }
