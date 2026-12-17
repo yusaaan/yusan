@@ -96,7 +96,7 @@ h2 { font-size: 27px; letter-spacing: -0.5px; line-height: 1.25; color: var(--te
 .ab { padding: 0; }
 .ab p { margin: 0; padding: 15px 0; border-top: 1px solid var(--line); color: var(--muted); overflow-wrap: anywhere; }
 .ab p:last-child { padding-bottom: 0; }
-.contact-link { color: var(--accent); margin-left: 4px; }
+.contact-link { color: inherit; margin-left: 4px; }
 
 @media (max-width: 768px) {
   header { padding-top: 48px; }
