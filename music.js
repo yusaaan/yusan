@@ -54,7 +54,7 @@
         return li;
       }));
       const label = list.previousElementSibling;
-      if (label) label.textContent = 'Most played this month:';
+      if (label) label.textContent = 'Refreshed monthly:';
     } catch {
       data = undefined; // try again on the next visit to the page
     }
