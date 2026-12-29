@@ -1,0 +1,30 @@
+name: Update top artists
+on:
+  schedule:
+    - cron: '17 18 * * *' # 00:02 Nepal time
+  workflow_dispatch:
+  push:
+    branches: [monthly-data]
+    paths: [scripts/**, .github/workflows/artists.yml]
+permissions:
+  contents: write
+concurrency: artists
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/fetch-artists.mjs
+        env:
+          LISTENBRAINZ_TOKEN: ${{ secrets.LISTENBRAINZ_TOKEN }}
+      - name: Save if changed
+        run: |
+          git add data
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update top artists"
+          git push

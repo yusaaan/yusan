@@ -1,44 +1,11 @@
-// "In my ears": most played artists over the last 30 days, from ListenBrainz.
+// "In my ears": most played artists over the last 30 days. A daily GitHub job
+// saves them to data/artists.json (see scripts/fetch-artists.mjs).
 // The hand-written list in the page stays if there's no data.
 (() => {
-  const users = ['zupyx', 'zupppyx'];
-  const top = 8;
-
-  async function listens(user, since) {
-    const all = [];
-    let before = '';
-    for (let page = 0; page < 100; page++) {
-      let res = await fetch(`https://api.listenbrainz.org/1/user/${encodeURIComponent(user)}/listens?count=100${before}`);
-      if (res.status === 429) { // rate limited: wait, then redo this page
-        await new Promise(r => setTimeout(r, 1000 * (Number(res.headers.get('X-RateLimit-Reset-In')) || 10)));
-        continue;
-      }
-      if (!res.ok) throw new Error(res.status);
-      const batch = (await res.json()).payload.listens;
-      const recent = batch.filter(l => l.listened_at >= since);
-      all.push(...recent);
-      if (!batch.length || recent.length < batch.length) break;
-      before = `&max_ts=${batch[batch.length - 1].listened_at}`;
-    }
-    return all;
-  }
-
   async function monthly() {
-    const since = Math.floor(Date.now() / 1000) - 30 * 86400;
-    const plays = new Map();
-    for (const l of (await Promise.all(users.map(u => listens(u, since)))).flat()) {
-      const meta = l.track_metadata;
-      const names = meta.additional_info?.artist_names || [meta.artist_name];
-      for (const name of new Set(names)) {
-        const link = meta.additional_info?.spotify_artist_ids?.[names.indexOf(name)];
-        const key = name.toLowerCase();
-        const entry = plays.get(key) || { name, count: 0 };
-        entry.count++;
-        entry.url ||= link;
-        plays.set(key, entry);
-      }
-    }
-    return [...plays.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)).slice(0, top);
+    const res = await fetch('/data/artists.json');
+    if (!res.ok) throw new Error(res.status);
+    return (await res.json()).artists;
   }
 
   let data;
