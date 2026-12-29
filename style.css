@@ -297,3 +297,23 @@ header h1.prism {
 .poem[open] summary::after { content: "\2212"; }
 .poem summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .verse { white-space: pre-wrap; font-family: var(--serif); font-size: 21px; line-height: 1.6; color: #e6cc9f; padding: 2px 0 24px; }
+
+/* Play count: shows the moment you hover or tap */
+.artists li[data-plays] { position: relative; }
+.artists li[data-plays]::after {
+  content: attr(data-plays);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  translate: -50% 0;
+  padding: 4px 10px;
+  border: 1px solid var(--hue);
+  border-radius: 8px;
+  background: #13161e;
+  color: #e9e6df;
+  font-size: 13px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+}
+.artists li[data-plays]:hover::after, .artists li[data-plays]:focus::after { opacity: 1; }

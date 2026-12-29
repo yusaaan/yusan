@@ -31,7 +31,8 @@
       list.replaceChildren(...artists.map(a => {
         const li = document.createElement('li');
         li.textContent = a.name;
-        li.title = `${a.count} ${a.count === 1 ? 'play' : 'plays'}`;
+        li.dataset.plays = `${a.count} ${a.count === 1 ? 'play' : 'plays'}`;
+        li.tabIndex = 0; // lets a tap show the count on phones
         return li;
       }));
       const label = list.previousElementSibling;
