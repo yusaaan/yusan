@@ -1,0 +1,44 @@
+{
+ "artists": [
+  {
+   "name": "Nirvana",
+   "count": 73,
+   "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
+  },
+  {
+   "name": "TOOL",
+   "count": 63,
+   "url": "https://open.spotify.com/artist/2yEwvVSSSUkcLeSTNyHKh8"
+  },
+  {
+   "name": "Pink Floyd",
+   "count": 50,
+   "url": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9"
+  },
+  {
+   "name": "Radiohead",
+   "count": 20,
+   "url": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
+  },
+  {
+   "name": "Kanye West",
+   "count": 15,
+   "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+  },
+  {
+   "name": "Chirag Khadka",
+   "count": 13,
+   "url": "https://open.spotify.com/artist/0jY0UiPdS83ok2FvnVxsQL"
+  },
+  {
+   "name": "Black Sabbath",
+   "count": 11,
+   "url": "https://open.spotify.com/artist/5M52tdBnJaKSvOpJGz8mfZ"
+  },
+  {
+   "name": "Enigma",
+   "count": 10,
+   "url": "https://open.spotify.com/artist/3DmG65yHQsMms7WAvrZOdt"
+  }
+ ]
+}

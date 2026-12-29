@@ -1,0 +1,646 @@
+{
+ "month": "2026-12",
+ "listens": 424,
+ "artists": [
+  {
+   "name": "Nirvana",
+   "count": 73,
+   "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
+  },
+  {
+   "name": "TOOL",
+   "count": 63,
+   "url": "https://open.spotify.com/artist/2yEwvVSSSUkcLeSTNyHKh8"
+  },
+  {
+   "name": "Pink Floyd",
+   "count": 50,
+   "url": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9"
+  },
+  {
+   "name": "Radiohead",
+   "count": 20,
+   "url": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
+  },
+  {
+   "name": "Kanye West",
+   "count": 15,
+   "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
+  },
+  {
+   "name": "Chirag Khadka",
+   "count": 13,
+   "url": "https://open.spotify.com/artist/0jY0UiPdS83ok2FvnVxsQL"
+  },
+  {
+   "name": "Black Sabbath",
+   "count": 11,
+   "url": "https://open.spotify.com/artist/5M52tdBnJaKSvOpJGz8mfZ"
+  },
+  {
+   "name": "Enigma",
+   "count": 10,
+   "url": "https://open.spotify.com/artist/3DmG65yHQsMms7WAvrZOdt"
+  },
+  {
+   "name": "Syd Barrett",
+   "count": 7,
+   "url": "https://open.spotify.com/artist/6Lt3HS8R2v8Q4G7ZkUWa8R"
+  },
+  {
+   "name": "Massive Attack",
+   "count": 6,
+   "url": "https://open.spotify.com/artist/6FXMGgJwohJLUSr5nVlf9X"
+  },
+  {
+   "name": "Red",
+   "count": 5,
+   "url": "https://open.spotify.com/artist/01crEa9G3pNpXZ5m7wuHOk"
+  },
+  {
+   "name": "Vangelis",
+   "count": 5,
+   "url": "https://open.spotify.com/artist/4P70aqttdpJ9vuYFDmf7f6"
+  },
+  {
+   "name": "B-Tribe",
+   "count": 4,
+   "url": "https://open.spotify.com/artist/5wAYxVWrOqP8vGrsSmfNnk"
+  },
+  {
+   "name": "Drake",
+   "count": 4,
+   "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+  },
+  {
+   "name": "Frank Ocean",
+   "count": 4,
+   "url": "https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM"
+  },
+  {
+   "name": "King Crimson",
+   "count": 4,
+   "url": "https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi"
+  },
+  {
+   "name": "Pantera",
+   "count": 4,
+   "url": "https://open.spotify.com/artist/14pVkFUHDL207LzLHtSA18"
+  },
+  {
+   "name": "Rage Against The Machine",
+   "count": 4,
+   "url": "https://open.spotify.com/artist/2d0hyoQ5ynDBnkvAbJKORj"
+  },
+  {
+   "name": "10 Years",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/0REMf7H0VP6DwfZ9MbuWph"
+  },
+  {
+   "name": "AKOVIANI",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/7vbBAaG8SOVhkoLuRdg5Jn"
+  },
+  {
+   "name": "Alice In Chains",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL"
+  },
+  {
+   "name": "Chevelle",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/56dO9zeHKuU5Gvfc2kxHNw"
+  },
+  {
+   "name": "Kendrick Lamar",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg"
+  },
+  {
+   "name": "Limp Bizkit",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/165ZgPlLkK7bf5bDoFc6Sb"
+  },
+  {
+   "name": "Megadeth",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
+  },
+  {
+   "name": "Queens of the Stone Age",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn"
+  },
+  {
+   "name": "Sade",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/47zz7sob9NUcODy0BTDvKx"
+  },
+  {
+   "name": "The Art Of Noise",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/77zrvBORXcnTyysjjKRfBU"
+  },
+  {
+   "name": "Travis Scott",
+   "count": 3,
+   "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+  },
+  {
+   "name": "A Perfect Circle",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/4DFhHyjvGYa9wxdHUjtDkc"
+  },
+  {
+   "name": "Bahramji",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/1TRLkR7OoXzEwUckYwHt5B"
+  },
+  {
+   "name": "Bullet For My Valentine",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/7iWiAD5LLKyiox2grgfmUT"
+  },
+  {
+   "name": "Cold",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/0Gw3a3BkWLwsMLFbOBmo6Q"
+  },
+  {
+   "name": "Crossfade",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/4IR8ZkpbyyKrqsIzchF3NB"
+  },
+  {
+   "name": "Deftones",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH"
+  },
+  {
+   "name": "Eminem",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
+  },
+  {
+   "name": "Enya",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/6uothxMWeLWIhsGeF7cyo4"
+  },
+  {
+   "name": "George Harrison",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/7FIoB5PHdrMZVC3q2HE5MS"
+  },
+  {
+   "name": "J. Cole",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5"
+  },
+  {
+   "name": "Kolm",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/2il2sBjwdjQzy5vQdNO8j4"
+  },
+  {
+   "name": "Led Zeppelin",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp"
+  },
+  {
+   "name": "Lil Wayne",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865"
+  },
+  {
+   "name": "Love and Death",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/4nrzg6bzMCRGsdQ5eD4d19"
+  },
+  {
+   "name": "Mastodon",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/1Dvfqq39HxvCJ3GvfeIFuT"
+  },
+  {
+   "name": "Meshuggah",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/3ggwAqZD3lyT2sbovlmfQY"
+  },
+  {
+   "name": "MF DOOM",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL"
+  },
+  {
+   "name": "Moby",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/3OsRAKCvk37zwYcnzRf5XF"
+  },
+  {
+   "name": "Nawaj Ansari",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/3dSiKDhXz6jbBNxFGSWO1y"
+  },
+  {
+   "name": "Nicolette",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/0ZC2lg6yD32OG48YKBi7Id"
+  },
+  {
+   "name": "Pusha T",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/0ONHkAv9pCAFxb0zJwDNTy"
+  },
+  {
+   "name": "Roger Waters",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/40DqL6Tv84cKT2pH2NMs9r"
+  },
+  {
+   "name": "Sinéad O'Connor",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/4sD9znwiVFx9cgRPZ42aQ1"
+  },
+  {
+   "name": "Sonic Youth",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6"
+  },
+  {
+   "name": "Soundgarden",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/5xUf6j4upBrXZPg6AI4MRK"
+  },
+  {
+   "name": "System Of A Down",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/5eAWCfyUhZtHHtBdNk56l1"
+  },
+  {
+   "name": "SZA",
+   "count": 2,
+   "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+  },
+  {
+   "name": "12 Stones",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0DrXhci3WAyo0WJv1RBOG6"
+  },
+  {
+   "name": "Air",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1P6U1dCeHxPui5pIrGmndZ"
+  },
+  {
+   "name": "Albedo 067",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1feh74WOPD4n2o9HsIzzvZ"
+  },
+  {
+   "name": "All India Radio",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/6abfAcMcC3hYJcaxzLeiCW"
+  },
+  {
+   "name": "Bent",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/59xljcfdN2Z9VX2U5RFKEa"
+  },
+  {
+   "name": "Björk",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA"
+  },
+  {
+   "name": "Bliss",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0WeWsgv7wWrgSHKBCInMv0"
+  },
+  {
+   "name": "Brian \"Head\" Welch",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/4Dd4L5XTvf8rjyfxhCdwsu"
+  },
+  {
+   "name": "Childish Gambino",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/73sIBHcqh3Z3NyqHKZ7FOL"
+  },
+  {
+   "name": "Chris Brown",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+  },
+  {
+   "name": "Chrisette Michele",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/3YJMzGjAm245zwJooY7PEj"
+  },
+  {
+   "name": "Chumbak",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/253199qyMnd7q6GltT2g5p"
+  },
+  {
+   "name": "Craig Armstrong",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/526q7RxT5KA1VGeQ5GMSHO"
+  },
+  {
+   "name": "Daft Punk",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/4tZwfgrHOc3mvqYlEYSvVi"
+  },
+  {
+   "name": "Demon Hunter",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/6f3a43i1MJZwdjEpV1M0oH"
+  },
+  {
+   "name": "Dina Rae",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/5jNmxPYz8QE5rYp4GDil8t"
+  },
+  {
+   "name": "Disturbed",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/3TOqt5oJwL9BE2NG9MEwDa"
+  },
+  {
+   "name": "DJ Premier",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/6GEykX11lQqp92UVOQQCC7"
+  },
+  {
+   "name": "Don Toliver",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+  },
+  {
+   "name": "Earshot",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/6eeYhqOX2cpsiHY6gVuvPA"
+  },
+  {
+   "name": "Frank Zappa",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/6ra4GIOgCZQZMOaUECftGN"
+  },
+  {
+   "name": "Future",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1RyvyyTE3xzB2ZywiAwp0i"
+  },
+  {
+   "name": "GLC",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/2hZ6jVi1cao5VlJHAEPzU7"
+  },
+  {
+   "name": "Govinda",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0a7EPvmT8Bf0ULv1xpO8Uc"
+  },
+  {
+   "name": "Harip Tatwo",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/36a7HoZpj40JdCJHu7I0gs"
+  },
+  {
+   "name": "JAŸ-Z",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB"
+  },
+  {
+   "name": "Jimi Hendrix",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4"
+  },
+  {
+   "name": "John Lennon",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H"
+  },
+  {
+   "name": "Julee Cruise",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/4Pt1HZtuJwrQB8l0ES5iTX"
+  },
+  {
+   "name": "Kali Uchis",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1U1el3k54VvEUzo3ybLPlM"
+  },
+  {
+   "name": "Khatra Lifestyle",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/5HbG0WbJRHW0yedLJAqfLP"
+  },
+  {
+   "name": "Killswitch Engage",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/37394IP6uhnjIpsawpMu4l"
+  },
+  {
+   "name": "Korn",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD"
+  },
+  {
+   "name": "Lisa Gerrard",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/3C4MmUJYQN9svNdedAR2BK"
+  },
+  {
+   "name": "Luna Mohamed",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/6YgMhRLp5elbG5zb8b5Bni"
+  },
+  {
+   "name": "Lupe Fiasco",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/01QTIT5P1pFP3QnnFSdsJf"
+  },
+  {
+   "name": "Mac Miller",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U"
+  },
+  {
+   "name": "Maneesh de Moor",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/7CUmdcvfZJrSsg4jnNNwHA"
+  },
+  {
+   "name": "Mashti",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0c2kLTUTikqUpkRjJOerzf"
+  },
+  {
+   "name": "Metro Boomin",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0iEtIxbK0KxaSlF7G42ZOp"
+  },
+  {
+   "name": "Michael Brook",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/5NTEVDdw1KuWN3cUX3kZ1y"
+  },
+  {
+   "name": "Morcheeba",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/6bWxFw65IEJzBYjx3SxUXd"
+  },
+  {
+   "name": "Mudvayne",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/2Pfv2w8a20xzC7Dr7QXRqM"
+  },
+  {
+   "name": "Nas",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/20qISvAhX20dpIbOOzGK3q"
+  },
+  {
+   "name": "Nusrat Fateh Ali Khan",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/5HcunTidTUrOaf8V0iJcvl"
+  },
+  {
+   "name": "Opeth",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0ybFZ2Ab08V8hueghSXm6E"
+  },
+  {
+   "name": "Paul Wall",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0k7Xl1pqI3tu8sSEjo5oEg"
+  },
+  {
+   "name": "Pebbles The Invisible Girl",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/34lNC2xOF1VtnRHk5ZCtU6"
+  },
+  {
+   "name": "Rajesh Nepali",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/57NuGPYlx3ZNOyYkejNKv2"
+  },
+  {
+   "name": "Rick Ross",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1sBkRIssrMs1AbVkOJbc7a"
+  },
+  {
+   "name": "Sacred Spirit",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/248xMFw1QPTbCwdaqGr972"
+  },
+  {
+   "name": "Seether",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/6B5c4sch27tWHAGdarpPaW"
+  },
+  {
+   "name": "Shofik",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/3P6RSGXsam1HOnAA9EZHGx"
+  },
+  {
+   "name": "Slayer",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1IQ2e1buppatiN1bxUVkrk"
+  },
+  {
+   "name": "Still Corners",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/4zKYrXs8iN4AeHmO8ZxNqp"
+  },
+  {
+   "name": "Sting",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0Ty63ceoRnnJKVEYP0VQpk"
+  },
+  {
+   "name": "Submersed",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0539gq2LM2VDs01rp8gnGz"
+  },
+  {
+   "name": "Suleymer",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/2aXVDfukbPifiycFn5UPAa"
+  },
+  {
+   "name": "The Velvet Underground",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1nJvji2KIlWSseXRSlNYsC"
+  },
+  {
+   "name": "The Who",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/67ea9eGLXYMsO2eYQRui3w"
+  },
+  {
+   "name": "THE-DREAM",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1W3FSF1BLpY3hlVIgvenLz"
+  },
+  {
+   "name": "Thievery Corporation",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/25KNo5GDS6ZpLkjasaecA3"
+  },
+  {
+   "name": "Thirty Seconds To Mars",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/0RqtSIYZmd4fiBKVFqyIqD"
+  },
+  {
+   "name": "Tracey Thorn",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/7xFnmid57ZE6iWEXdEXO3b"
+  },
+  {
+   "name": "Trumpet Thing",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/2hrpEtDDFgkSpYpKbv7ja1"
+  },
+  {
+   "name": "TRUSTcompany",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/21ALJSG7U07dShegeJQ2xA"
+  },
+  {
+   "name": "Ty Dolla $ign",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/7c0XG5cIJTrrAgEC3ULPiq"
+  },
+  {
+   "name": "Tyler, The Creator",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF"
+  },
+  {
+   "name": "UFO",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/2Omy3P5hFZym7FKum1JA1s"
+  },
+  {
+   "name": "Underworld",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/1PXHzxRDiLnjqNrRn2Xbsa"
+  },
+  {
+   "name": "Young Thug",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/50co4Is1HCEo8bhOyUWKpn"
+  },
+  {
+   "name": "Ziggan",
+   "count": 1,
+   "url": "https://open.spotify.com/artist/5AEbKe1WEu1QarkPJnV0Wl"
+  }
+ ]
+}
