@@ -297,3 +297,23 @@ header h1.prism {
 .poem[open] summary::after { content: "\2212"; }
 .poem summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .verse { white-space: pre-wrap; font-family: var(--serif); font-size: 21px; line-height: 1.6; color: #e6cc9f; padding: 2px 0 24px; }
+
+/* Song names: tap to open on Spotify */
+a.song {
+  display: inline-block;
+  padding: 0 10px;
+  border: 1px solid rgba(143, 180, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(143, 180, 255, 0.1);
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.25s, box-shadow 0.25s, transform 0.25s;
+}
+a.song::before { content: "\266A"; margin-right: 6px; }
+a.song:hover, a.song:focus-visible {
+  background: rgba(143, 180, 255, 0.2);
+  box-shadow: 0 0 18px rgba(143, 180, 255, 0.45);
+  transform: translateY(-1px);
+}
