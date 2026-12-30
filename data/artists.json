@@ -1,18 +1,23 @@
 {
  "artists": [
   {
-   "name": "Nirvana",
-   "count": 73,
-   "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
+   "name": "Syd Barrett",
+   "count": 171,
+   "url": "https://open.spotify.com/artist/6Lt3HS8R2v8Q4G7ZkUWa8R"
   },
   {
    "name": "TOOL",
-   "count": 63,
+   "count": 89,
    "url": "https://open.spotify.com/artist/2yEwvVSSSUkcLeSTNyHKh8"
   },
   {
+   "name": "Nirvana",
+   "count": 87,
+   "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
+  },
+  {
    "name": "Pink Floyd",
-   "count": 50,
+   "count": 51,
    "url": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9"
   },
   {
@@ -32,13 +37,8 @@
   },
   {
    "name": "Black Sabbath",
-   "count": 11,
+   "count": 12,
    "url": "https://open.spotify.com/artist/5M52tdBnJaKSvOpJGz8mfZ"
-  },
-  {
-   "name": "Enigma",
-   "count": 10,
-   "url": "https://open.spotify.com/artist/3DmG65yHQsMms7WAvrZOdt"
   }
  ]
 }
